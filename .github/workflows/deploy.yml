@@ -34,16 +34,10 @@ jobs:
           npm ci
           npm run build
 
-      - name: Prepare combined GitHub Pages artifact
-        run: |
-          mkdir -p _site/event-platform
-          cp index.html styles.css script.js _site/
-          cp -r event-platform/frontend/dist/* _site/event-platform/
-
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./_site
+          path: ./event-platform/frontend/dist
 
   deploy:
     environment:
