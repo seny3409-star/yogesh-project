@@ -1,3 +1,3 @@
 # yogesh-project
-my project on event registration and ticket
+My project on event registration and ticketing platform
 
