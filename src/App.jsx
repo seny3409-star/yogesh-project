@@ -493,7 +493,13 @@ export default function App() {
             </div>
           </div>
           <div style={{ fontSize: '0.88rem', color: '#e2e8f0' }}>
-            Support: <strong>{BRAND_INFO.phone}</strong>
+            Support:{' '}
+            <a
+              href={`tel:${BRAND_INFO.phone.replace(/\s+/g, '')}`}
+              style={{ color: '#38bdf8', fontWeight: 700, textDecoration: 'none' }}
+            >
+              {BRAND_INFO.phone}
+            </a>
           </div>
         </div>
         <div className="footer-bottom">
